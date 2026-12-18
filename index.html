@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alpha Burger &amp; Makarna · Sektörün Alfası · Polatlı</title>
-<meta name="description" content="Alpha Burger &amp; Makarna, Polatlı. 2026'yı ağır kapatıyoruz, 2027'ye tam alfa giriyoruz. Ticket geçerli.">
+<meta name="description" content="Alpha Burger &amp; Makarna, Polatlı. Doymak herkesin işi, akılda kalmak alfanın. El yapımı burger ve makarna.">
 <meta name="theme-color" content="#0B2C20">
 <meta property="og:title" content="Alpha Burger &amp; Makarna · Sektörün Alfası">
-<meta property="og:description" content="Sezon finali başladı. Yeni sezon 2027, aynı alfa.">
+<meta property="og:description" content="Doymak herkesin işi. Akılda kalmak, alfanın.">
 <meta property="og:image" content="img/7949.jpg">
 <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,8 @@
   <div class="loader__bar"><i></i></div>
 </div>
 
-<canvas class="sesame" aria-hidden="true"></canvas>
+<canvas class="snow" aria-hidden="true"></canvas>
+<div class="frost" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><i></i></div>
 
 <header class="nav">
@@ -32,10 +33,20 @@
   <nav class="nav__links">
     <a href="#sahne">Sahne</a>
     <a href="#lezzet">Lezzet</a>
+    <a href="#mutfak">Mutfak</a>
     <a href="#kart">Kart</a>
-    <a href="#final">Final</a>
+    <a href="#final">2027</a>
   </nav>
-  <a class="btn btn--small magnet" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">@alpha.burgerr</a>
+  <div class="nav__end">
+    <a class="btn btn--small magnet nav__ig" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">@alpha.burgerr</a>
+    <button class="winter-btn" type="button" data-winter-toggle aria-pressed="false" aria-label="Kış modunu aç">
+      <span class="winter-btn__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3 10.2l3.4-1 -1-3.4M21 13.8l-3.4 1 1 3.4M3 13.8l3.4 1-1 3.4M21 10.2l-3.4-1 1-3.4"/></g></svg>
+      </span>
+      <span class="winter-btn__txt"><span class="winter-btn__k">Kış modu</span><b data-winter-state>Kapalı</b></span>
+      <span class="winter-btn__sw" aria-hidden="true"><i></i></span>
+    </button>
+  </div>
 </header>
 
 <main id="top">
@@ -47,24 +58,26 @@
       <div class="layer layer--year" data-depth="0.35"><span>2027</span></div>
       <div class="layer layer--tiles" data-depth="0.25"></div>
       <div class="layer layer--photo" data-depth="0.6">
-        <figure class="arch">
-          <img src="img/7949.jpg" alt="Alpha burger, susamlı ekmek ve eriyen peynirle elde tutulurken">
-          <figcaption>Sezon finali · 16–31 Aralık</figcaption>
+        <figure class="arch" data-slides>
+          <img class="arch__slide is-on" src="img/7949.jpg" alt="Alpha burger, susamlı ekmek ve eriyen peynirle elde tutulurken">
+          <img class="arch__slide" src="img/7953.jpg" alt="Alpha burger yakın çekim">
+          <img class="arch__slide" src="img/7938.jpg" alt="Parmesanlı spagetti tabakta">
+          <figcaption class="arch__dots" aria-hidden="true"></figcaption>
         </figure>
       </div>
       <div class="layer layer--alpha a1" data-depth="0.9">α</div>
       <div class="layer layer--alpha a2" data-depth="1.2">α</div>
       <div class="layer layer--alpha a3" data-depth="0.5">α</div>
       <div class="layer layer--title" data-depth="1">
-        <p class="eyebrow"><span class="dot"></span>Sezon finali · 2026</p>
+        <p class="eyebrow"><span class="dot"></span><span data-w="Kış modu · Polatlı">Burger &amp; Makarna · Polatlı</span></p>
         <h1 class="hero__title">
           <span class="line"><span class="split">SEKTÖRÜN</span></span>
           <span class="line"><span class="split split--or">ALFASI.</span></span>
         </h1>
-        <p class="hero__lead">Burger &amp; makarna, Polatlı. 2026'yı ağır kapatıyoruz, 2027'ye tam alfa giriyoruz.</p>
+        <p class="hero__lead"><strong data-w="Dışarısı soğuk.">Doymak herkesin işi.</strong> <span data-w="İçerisi alfa.">Akılda kalmak, alfanın.</span></p>
         <div class="hero__cta">
           <a class="btn magnet" href="#sahne">İçeri gir <span aria-hidden="true">↓</span></a>
-          <a class="btn btn--ghost magnet" href="#final">2027'ye kaç gün?</a>
+          <a class="btn btn--ghost magnet" href="#mutfak">Mutfağa bak</a>
         </div>
       </div>
     </div>
@@ -73,8 +86,8 @@
 
   <!-- Alfa şeritleri -->
   <section class="tapes" aria-hidden="true">
-    <div class="tape tape--or"><div class="tape__track" data-tape="1">SEZON FİNALİ ✦ 16–31 ARALIK ✦ YENİ SEZON 2027 ✦ SEKTÖRÜN ALFASI ✦ TICKET GEÇERLİ ✦ SEZON FİNALİ ✦ 16–31 ARALIK ✦ YENİ SEZON 2027 ✦ SEKTÖRÜN ALFASI ✦ TICKET GEÇERLİ ✦&nbsp;</div></div>
-    <div class="tape tape--cr"><div class="tape__track" data-tape="-1">BURGER &amp; MAKARNA ✦ POLATLI ✦ @ALPHA.BURGERR ✦ PEYNİR ERİDİ, BAHANE BİTTİ ✦ BURGER &amp; MAKARNA ✦ POLATLI ✦ @ALPHA.BURGERR ✦ PEYNİR ERİDİ, BAHANE BİTTİ ✦&nbsp;</div></div>
+    <div class="tape tape--or"><div class="tape__track" data-tape="1" data-w="DIŞARISI SOĞUK ✦ İÇERİSİ ALFA ✦ SICAK BURGER ✦ BUHARI TÜTEN MAKARNA ✦ KIŞ MODU AÇIK ✦ DIŞARISI SOĞUK ✦ İÇERİSİ ALFA ✦ SICAK BURGER ✦ BUHARI TÜTEN MAKARNA ✦ KIŞ MODU AÇIK ✦&nbsp;">SEKTÖRÜN ALFASI ✦ EL YAPIMI BURGER ✦ EL YAPIMI MAKARNA ✦ DOYMAK HERKESİN İŞİ ✦ AKILDA KALMAK ALFANIN ✦ SEKTÖRÜN ALFASI ✦ EL YAPIMI BURGER ✦ EL YAPIMI MAKARNA ✦ DOYMAK HERKESİN İŞİ ✦ AKILDA KALMAK ALFANIN ✦&nbsp;</div></div>
+    <div class="tape tape--cr"><div class="tape__track" data-tape="-1">BURGER &amp; MAKARNA ✦ POLATLI ✦ @ALPHA.BURGERR ✦ PEYNİR ERİDİ, BAHANE BİTTİ ✦ BİR ISIRIK, TAM ALFA ✦ BURGER &amp; MAKARNA ✦ POLATLI ✦ @ALPHA.BURGERR ✦ PEYNİR ERİDİ, BAHANE BİTTİ ✦ BİR ISIRIK, TAM ALFA ✦&nbsp;</div></div>
   </section>
 
   <!-- SAHNE: kaydırdıkça içine uçulan 3D tünel -->
@@ -85,7 +98,7 @@
         <span class="tunnel__count"><b data-tunnel-num>01</b> / 06</span>
       </div>
       <div class="tunnel__world" data-world>
-        <div class="t-item t-word" data-z="300" data-x="0" data-y="0"><span>Kaydır.</span><small>Sezonun içine giriyoruz.</small></div>
+        <div class="t-item t-word" data-z="300" data-x="0" data-y="0"><span>Kaydır.</span><small data-w="Soğuktan içeri giriyoruz.">Mutfağın içine giriyoruz.</small></div>
         <div class="t-item t-photo" data-z="1500" data-x="-0.24" data-y="0.02"><img src="img/7953.jpg" alt="Alpha burger yakın çekim"></div>
         <div class="t-item t-word t-word--right" data-z="1900" data-x="0.2" data-y="-0.05"><span>Peynir eridi,</span><span class="or">bahane bitti.</span></div>
         <div class="t-item t-photo t-photo--wide" data-z="3200" data-x="0.24" data-y="0.04"><img src="img/7942.jpg" alt="Burger, patates ve soslar servis tepsisinde"></div>
@@ -94,7 +107,7 @@
         <div class="t-item t-word t-word--right" data-z="5300" data-x="0.2" data-y="-0.04"><span>Parmesan</span><span class="or">yağmuru başladı.</span></div>
         <div class="t-item t-photo" data-z="6600" data-x="0.22" data-y="0.03"><img src="img/7962.jpg" alt="Kremalı penne, mekânın yeşil fayanslarının önünde"></div>
         <div class="t-item t-word t-word--left" data-z="7000" data-x="-0.2" data-y="-0.04"><span>El yapımı.</span><span class="or">Acele yok, bekleme de yok.</span></div>
-        <div class="t-item t-year" data-z="8600" data-x="0" data-y="0"><span>2027</span><small>Yeni sezon. Aynı alfa.</small></div>
+        <div class="t-item t-year" data-z="8600" data-x="0" data-y="0"><span>2027</span><small>Yeni yıl. Aynı alfa.</small></div>
       </div>
       <div class="tunnel__vignette"></div>
     </div>
@@ -108,10 +121,10 @@
       <p class="sec-lead reveal">Seçim sizin. İkisi de aynı mutfaktan, aynı özenle çıkıyor.</p>
     </header>
     <div class="duo__grid">
-      <a class="tilt" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">
+      <a class="tilt tilt--burger" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">
         <div class="tilt__inner">
-          <img class="tilt__img" src="img/7949.jpg" alt="Alpha burger">
-          <div class="tilt__shade"></div>
+          <span class="tilt__bgword" aria-hidden="true">BURGER</span>
+          <img class="tilt__img" src="img/kesik/7949.png" alt="Alpha burger" loading="lazy">
           <div class="tilt__glare"></div>
           <div class="tilt__txt">
             <span class="tilt__no">01</span>
@@ -120,10 +133,10 @@
           </div>
         </div>
       </a>
-      <a class="tilt tilt--down" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">
+      <a class="tilt tilt--pasta" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">
         <div class="tilt__inner">
-          <img class="tilt__img" src="img/7970.jpg" alt="Alpha kremalı penne">
-          <div class="tilt__shade"></div>
+          <span class="tilt__bgword" aria-hidden="true">MAKARNA</span>
+          <img class="tilt__img" src="img/kesik/7970.png" alt="Alpha kremalı penne" loading="lazy">
           <div class="tilt__glare"></div>
           <div class="tilt__txt">
             <span class="tilt__no">02</span>
@@ -135,25 +148,33 @@
     </div>
   </section>
 
-  <!-- HALKA: kaydırdıkça dönen 3D fotoğraf silindiri -->
-  <section class="ring" data-ring>
-    <div class="ring__sticky">
-      <h2 class="ring__title"><span>Sezonun</span><span class="or">kareleri</span></h2>
-      <div class="ring__scene">
-        <div class="ring__spin" data-spin>
-          <img src="img/7949.jpg" alt="">
-          <img src="img/7938.jpg" alt="">
-          <img src="img/7970.jpg" alt="">
-          <img src="img/7953.jpg" alt="">
-          <img src="img/7959.jpg" alt="">
-          <img src="img/7962.jpg" alt="">
-          <img src="img/7949.jpg" alt="">
-          <img src="img/7938.jpg" alt="">
-          <img src="img/7970.jpg" alt="">
-          <img src="img/7953.jpg" alt="">
-        </div>
+  <!-- MUTFAK: kaydırdıkça sırayla sahneye çıkan ürünler -->
+  <section class="show" id="mutfak" data-show>
+    <div class="show__sticky">
+      <div class="show__word" aria-hidden="true"><span data-show-word>BURGER</span></div>
+      <div class="show__stage" data-show-stage>
+        <div class="show__plate"></div>
+        <img class="show__item" src="img/kesik/7949.png" alt="Alpha burger" loading="lazy"
+             data-name="BURGER" data-title="Burger" data-line="Peynir eridi, bahane bitti.">
+        <img class="show__item" src="img/kesik/7938.png" alt="Parmesanlı spagetti" loading="lazy"
+             data-name="SPAGETTİ" data-title="Spagetti" data-line="Parmesan yağmuru başladı.">
+        <img class="show__item show__item--wide" src="img/kesik/7942.png" alt="Burger, patates ve iki sos servis tepsisinde" loading="lazy"
+             data-name="TAM TABAK" data-title="Burger tabağı" data-line="Burger, patates, iki sos. Eksiği yok.">
+        <img class="show__item" src="img/kesik/7970.png" alt="Kremalı penne" loading="lazy"
+             data-name="PENNE" data-title="Penne" data-line="Pazartesi sendromuna parmesan.">
+        <img class="show__item" src="img/kesik/7953.png" alt="Alpha burger yakın çekim" loading="lazy"
+             data-name="İKİ ELLE" data-title="Burger" data-line="Bu burger iki elle yenir.">
+        <img class="show__item" src="img/kesik/7959.png" alt="Kıymalı spagetti" loading="lazy"
+             data-name="SPAGETTİ" data-title="Spagetti" data-line="Sosu bol, bahanesi yok.">
       </div>
-      <p class="ring__note">Hepsi gerçek, hepsi bizim mutfaktan. Yeni kareler her hafta <a href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">@alpha.burgerr</a>'da.</p>
+      <div class="show__info">
+        <p class="eyebrow"><span class="dot"></span>Mutfaktan çıkanlar</p>
+        <div class="show__count"><b data-show-no>01</b><span>/ 06</span></div>
+        <h2 class="show__title" data-show-title>Burger</h2>
+        <p class="show__line" data-show-line>Peynir eridi, bahane bitti.</p>
+      </div>
+      <div class="show__thumbs" data-show-thumbs></div>
+      <p class="show__hint" aria-hidden="true"><span class="hint-desk">Kaydırın ya da küçük resimlere tıklayın. Fareyle tabağı çevirin.</span><span class="hint-touch">Kaydırın ya da küçük resimlere dokunun.</span></p>
     </div>
   </section>
 
@@ -179,11 +200,11 @@
     </div>
   </section>
 
-  <!-- FİNAL: 2027 geri sayımı + havai fişek -->
+  <!-- 2027: geri sayım + havai fişek -->
   <section class="final" id="final" data-final>
     <canvas class="fireworks" aria-hidden="true"></canvas>
     <div class="final__inner">
-      <p class="eyebrow eyebrow--center"><span class="dot"></span><span data-final-eyebrow>Final gecesine kalan</span></p>
+      <p class="eyebrow eyebrow--center"><span class="dot"></span><span data-final-eyebrow>2027'ye kalan</span></p>
       <h2 class="final__title" data-final-title>2027</h2>
       <div class="countdown" data-countdown>
         <div><b data-cd="d">00</b><span>gün</span></div>
@@ -191,7 +212,7 @@
         <div><b data-cd="m">00</b><span>dakika</span></div>
         <div><b data-cd="s">00</b><span>saniye</span></div>
       </div>
-      <p class="final__lead">2026'nın son masası bizde. Yılbaşı çalışma saatlerimizi Instagram'da paylaşıyoruz.</p>
+      <p class="final__lead">Yeni yıla tok girin. Yılbaşı çalışma saatlerimizi Instagram'da paylaşıyoruz.</p>
       <a class="btn magnet" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">Instagram'da takip et</a>
       <p class="final__tip">İpucu: ekrana dokunun, bir fişek de siz atın.</p>
     </div>
@@ -206,9 +227,9 @@
         <a class="info__a" href="https://www.instagram.com/alpha.burgerr/" target="_blank" rel="noopener">Yol tarifi için DM →</a>
       </div>
       <div class="info__cell">
-        <span class="info__k">Ödeme</span>
-        <span class="info__v">Ticket geçerli</span>
-        <span class="info__a">Öğle arası alfası.</span>
+        <span class="info__k">Mutfak</span>
+        <span class="info__v">Burger &amp; makarna</span>
+        <span class="info__a">El yapımı. Acele yok.</span>
       </div>
       <div class="info__cell">
         <span class="info__k">Takip</span>
@@ -224,7 +245,7 @@
   <div class="foot__mark" data-foot><span>ALPHA</span></div>
   <div class="foot__row">
     <img src="img/logo.svg" alt="" class="foot__logo">
-    <p>Alpha Burger &amp; Makarna · Sektörün Alfası<br><span>© <span data-year>2026</span> · Polatlı</span></p>
+    <p>Alpha Burger &amp; Makarna · Sektörün Alfası<br><span>© <span data-year>2026</span> · kemalselimkoc</span></p>
     <a href="#top" class="foot__top magnet">Başa dön ↑</a>
   </div>
 </footer>
