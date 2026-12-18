@@ -115,7 +115,7 @@ a{color:inherit}
 .layer--year span{font:900 clamp(180px,38vw,620px)/.8 var(--head);letter-spacing:-.05em;color:color-mix(in srgb,var(--cr) 5%,transparent);transform:translateY(6%)}
 .layer--photo{right:clamp(-40px,6vw,140px);top:50%;width:min(36vw,520px);translate:0 -46%}
 .arch{position:relative;border-radius:999px 999px 28px 28px;overflow:hidden;aspect-ratio:9/13;box-shadow:0 60px 120px -30px #000c,0 0 0 1px color-mix(in srgb,var(--cr) 14%,transparent);transform:rotateY(-14deg) rotateX(4deg);transform-style:preserve-3d;transition:transform .6s var(--ease);background:var(--g7)}
-.arch__slide{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;object-position:center 30%;opacity:0;transform:scale(1.18) rotate(2deg);transition:opacity 1.2s var(--ease),transform 6s linear}
+.arch__slide{position:absolute;inset:0;width:100%;height:124%;object-fit:cover;object-position:center 30%;opacity:0;transform:scale(1.18) rotate(2deg);transition:opacity 1.2s var(--ease),transform 6s linear}
 .arch__slide.is-on{opacity:1;transform:scale(1.02) rotate(0)}
 .arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,color-mix(in srgb,var(--g8) 82%,transparent));pointer-events:none}
 .arch__dots{position:absolute;left:0;right:0;bottom:22px;z-index:2;display:flex;justify-content:center;gap:8px}
@@ -219,6 +219,20 @@ a{color:inherit}
 .hint-touch{display:none}
 @media (pointer:coarse){.hint-desk{display:none}.hint-touch{display:inline}}
 
+/* ---------- Galeri: 3D şerit ---------- */
+.flow{position:relative;height:440vh;background:linear-gradient(180deg,var(--deep),var(--g8) 40%)}
+.flow__sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;perspective:1400px}
+.flow__head{position:absolute;left:clamp(18px,5vw,80px);right:clamp(18px,5vw,80px);top:clamp(80px,13vh,130px);display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;z-index:2}
+.flow__head .eyebrow{width:100%}
+.flow__title{font:900 clamp(34px,5vw,80px)/.95 var(--head);letter-spacing:-.03em}
+.flow__track{display:flex;gap:clamp(16px,2.4vw,34px);margin-top:clamp(90px,14vh,140px);padding:0 calc(50vw - clamp(200px,22vw,320px)/2);width:max-content;transform-style:preserve-3d;will-change:transform}
+.flow__card{position:relative;flex:none;width:clamp(200px,22vw,320px);aspect-ratio:4/5;border-radius:20px;overflow:hidden;display:block;box-shadow:0 40px 80px -30px #000d,0 0 0 1px color-mix(in srgb,var(--cr) 14%,transparent);will-change:transform;transition:box-shadow .4s;background:var(--g7)}
+.flow__card img{width:100%;height:100%;object-fit:cover}
+.flow__card span{position:absolute;left:14px;top:12px;font:700 13px/1 var(--cond);letter-spacing:.25em;color:var(--cr);background:#0007;padding:6px 9px;border-radius:999px}
+.flow__card:hover{box-shadow:0 40px 80px -30px #000d,0 0 0 2px var(--or)}
+.flow__bar{position:absolute;left:clamp(18px,5vw,80px);right:clamp(18px,5vw,80px);bottom:clamp(24px,5vh,50px);height:2px;background:color-mix(in srgb,var(--cr) 15%,transparent)}
+.flow__bar i{display:block;height:100%;background:var(--or);transform-origin:left;transform:scaleX(0)}
+
 /* ---------- Kart ---------- */
 .card3d{position:relative;height:320vh;background:linear-gradient(180deg,var(--g8),var(--g9) 50%,var(--g8))}
 .card3d__sticky{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:clamp(20px,5vw,80px);padding:0 clamp(16px,6vw,100px);overflow:hidden}
@@ -302,6 +316,8 @@ a{color:inherit}
   .show__info{bottom:92px}
   .show__count{margin:10px 0 4px}
   .show__hint{display:none}
+  .flow__card{width:62vw}
+  .flow__track{padding:0 19vw;margin-top:120px}
   .card3d__sticky{grid-template-columns:1fr;align-content:center;gap:30px}
   .card3d__copy .sec-lead{font-size:16px}
   .stamps{display:none}

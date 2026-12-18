@@ -12,7 +12,11 @@
   /* Kış modunda değişecek görseller: { 'normal görsel yolu': 'kış görseli yolu' }
      Kış görselleri gelince img/kis/ klasörüne koyup buraya eklemek yeterli. */
   const WINTER_IMAGES = {
-    // 'img/7949.jpg': 'img/kis/noel-baba-burger.jpg',
+    'img/hero-1.jpg': 'img/kis/noel-burger.jpg',
+    'img/hero-2.jpg': 'img/kis/noel-cephe.jpg',
+    'img/hero-3.jpg': 'img/kis/noel-cephe-2.jpg',
+    'img/7953.jpg': 'img/kis/noel-burger.jpg',
+    'img/7962.jpg': 'img/kis/noel-cephe.jpg',
   };
 
   let W = innerWidth, H = innerHeight;
@@ -122,6 +126,9 @@
   const stamps = $$('.stamps li');
 
   const foot = $('[data-foot]');
+
+  const flow = $('[data-flow]'), flowTrack = $('[data-flow-track]'), flowBar = $('[data-flow-bar]');
+  const flowCards = $$('.flow__card', flowTrack);
 
   /* ---------- MUTFAK: ürün sahnesi ---------- */
   const show = $('[data-show]');
@@ -262,6 +269,21 @@
       const act = clamp(Math.round(f), 0, N - 1);
       if (act !== showActive) { showActive = act; setShowText(act); }
       showWord.style.transform = `translate3d(${(act - f) * W * 0.3 + mouse.sx * -40}px, ${mouse.sy * -16}px, 0)`;
+    }
+
+    // GALERİ: kaydırdıkça şerit yana akar, kartlar ortaya göre 3D döner
+    const flr = flow.getBoundingClientRect();
+    if (flr.top < H && flr.bottom > 0) {
+      const p = prog(flow);
+      const span = flowTrack.scrollWidth - W;
+      flowTrack.style.transform = `translate3d(${-p * span}px, 0, 0)`;
+      flowBar.style.transform = `scaleX(${p})`;
+      flowCards.forEach(c => {
+        const cx = c.offsetLeft + c.offsetWidth / 2 - p * span;
+        const dx = clamp((cx - W / 2) / (W / 2), -1.5, 1.5);
+        c.style.transform = `rotateY(${dx * -32 + mouse.sx * 8}deg) translateZ(${-Math.abs(dx) * 160}px) translateY(${Math.abs(dx) * 18}px)`;
+        c.style.opacity = (1 - Math.min(Math.abs(dx), 1.2) * 0.45).toFixed(3);
+      });
     }
 
     // KART: döner, damgalar dolar
@@ -507,6 +529,7 @@
       const w = WINTER_IMAGES[img.dataset.src0];
       if (w) img.setAttribute('src', on ? w : img.dataset.src0);
     });
+    showSlide(0); // kış modunda ilk kare Noel Babalı burger
     document.querySelector('meta[name="theme-color"]').setAttribute('content', on ? '#0A1A31' : '#0B2C20');
     // Kış modunda kar yoğunlaşır, kristaller düşer
     flakes = flakes.map(() => newFlake(true));
